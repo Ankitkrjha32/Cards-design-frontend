@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+
+
+    <style>
+   *{
+    margin: 0px;
+    padding: 0px;
+   }
+.container{
+            height: 100vh;
+            width: 100vw;
+            background: linear-gradient(to right, #0cbaba, #380036, darksalmon);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+}
+.box{
+        height: 550px;
+        width: 400px;
+        /* background-color: aliceblue; */
+        border-radius: 30px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        /* justify-content: center; */
+        background: radial-gradient(circle at top left, #23EC05, #D712C5);
+        box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+        gap: 19px;
+        border: 4px solid greenyellow;
+
+}
+.box:hover{
+    border: 3px solid red;
+    /* transform: scale(2); */
+    transition: all 4sec linear 0;
+}
+button{
+
+    /* display: flex; */
+    /* justify-content: space-between;
+    align-items: center; */
+    font-weight: 300;
+    /* font-style: italic; */
+    font-size: larger;
+    border-radius: 12px;
+    background-color: rgb(204, 216, 214);
+
+}
+.tittle{
+    font-size: 1.0rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-left: 6px;
+    gap: 30px;
+
+    
+}
+/* .box.buttonsfav{
+    font-size:2px;
+
+    color: #23EC05;
+
+} */
+.box img{
+    /* border: 4px solid; */
+     border-radius: 18px;
+    width: 400px;
+}
+.tittle a{
+    text-decoration: none;
+    color: rgb(44, 1, 84);
+    font-size: 1.2rem;
+}
+a:hover{
+    color: red;
+}
+#displayfav{
+    background-color: rgb(0, 136, 255);
+    height: 40px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+#displayfav:hover{
+    background-color: rgb(188, 188, 140);
+}
+</style>
+</head>
+<body>
+<div class="container">
+    <div class="box">
+        <div class="image">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSiaboWuK3TaQdyMyWEZXffvZqxvtuHtEzgpQ&usqp=CAU" alt="" srcset="">
+        </div>
+        <div class="tittle">
+            <a href="#">SCAN TO  BUY THIS ITEM</a>
+            <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Libero a eius neque consectetur at laudantium commodi vel rem molestias blanditiis.</p>
+        </div> 
+            
+        
+        <button id="displayfav">
+                CLICK TO SEARCH
+        </button>
+    
+        
+
+        <footer>
+            Copyright &copy reserved for Ankit Pvt Ltd
+        </footer>
+                
+           
+        </div>
+    </div>
+</div>
+   
+</body>
+</html>
